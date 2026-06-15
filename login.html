@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        body{
+            box-sizing:border-box;
+            font-family: "Arial", Helvetica, sans-serif;
+            background: #dfe5eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        /* Forgot password link */
+        .options a{
+            text-decoration: none;
+            color: rgb(74, 23, 123);
+        }
+
+        /* container for the login card */
+        .login-card{
+            background-color: aliceblue;
+            border-radius: 22px;
+            padding: 40px;
+            width: 380px;
+            height: 500px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+            
+        
+        /* Welcome Back */
+        .login-card h2{
+            font-size: larger;
+            margin-bottom: 3px;
+        }
+
+        /* Container for the entire login form */
+        .login-wrapper{
+            width: 65%;
+            max-width: 1200px;
+            height: 600px;
+            padding: 80px;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #4b82ff, #b390f5, #d6edf8);
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .login-form{
+            display: flex;
+            flex-direction: column;
+            margin-bottom: 10px;
+        }
+
+        form label{
+            text-align: left;
+            margin-bottom: 8px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        
+        form input{
+            width: 90%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+
+        input:focus{
+
+        border-color:#5c73ff;
+
+        }
+
+        /* Home Link */
+        .home{
+            position: absolute;
+            top: 10px;
+            left: 25px;
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .logo{
+            position: absolute;
+            top: 10px;
+            font-weight: 600;
+            color: white;
+            margin-top:40px;
+            letter-spacing:1px;
+            font-size: larger;
+            
+
+        }
+
+        input{
+            padding: 10px;
+
+            border: 1px solid rgb(205, 198, 198);
+
+            border-radius: 12px;
+
+            margin-bottom: 20px;
+
+            outline: none;
+        }
+
+        /* Sign in button */
+        .sign-in{
+            width: 80%;
+            padding: 10px;
+            background-color: #4b82ff;
+            color: white;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            font-size: medium;
+            cursor: pointer;
+            
+
+        }
+
+        /* Sign in with Google button */
+        .g-btn{
+            width: 80%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            background-color: rgba(245, 245, 245, 0.804);
+            color: black;
+            border-radius: 12px;
+            font-size: medium;
+            cursor: pointer;
+        }
+
+        /* container for Remember me and Password */
+        .options{
+
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            font-size:13px;
+            margin: 10px 0;
+            width: 100%;
+
+        }
+
+        /* Label for remember me Checkbox */
+        .remember{
+
+            display:flex;
+            align-items:center;
+            gap:5px;
+            font-weight:normal;
+            white-space: nowrap;
+            
+        }
+
+        
+        /* container for buttons */
+        .button{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+
+        }
+        /* We missed you text */
+        .sub{
+            color: grey;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        /* Don't have an account text */
+        .account{
+            color: gray;
+            font-size: small;
+            font-weight: lighter;
+        }
+        
+        /* Sign up link */
+        .sign-up{
+            text-decoration: none;
+            color: #4b82ff;
+            color: rgb(74, 23, 123);
+            font-weight: 600;
+        }
+
+        
+
+        
+    </style>
+</head>
+<body>
+    <div class="login-wrapper">
+        <a href="#" class="home">< Home Page</a>
+
+        <div class="logo"> ✦ PEPPO</div>
+
+    
+
+        <div class="login-card">
+            <h2>Welcome back!</h2>
+            <p class="sub">We missed you! Please enter your details.</p>
+
+            <form class="login-form">
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Password</label>
+                <input type="password" placeholder="Enter Password">
+
+                <div class="options">
+
+                    <label class="remember" >
+                    <input type="checkbox"> Remember me 
+                    </label>
+                    <a href="#"> Forgot Password?</a>
+                   
+                </div>
+
+                <div class="button">
+                    <button class="sign-in">Sign in</button>
+
+                    <button class="g-btn">Sign in with google</button>
+
+                </div>
+
+
+            
+
+                
+
+                <p class="account">Don't have an account? <a href="#" class="sign-up">Sign up</a></p>
+            </form>
+        </div>
+
+       
+
+
+    </div>
+</body>
+</html>
